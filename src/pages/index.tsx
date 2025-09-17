@@ -185,7 +185,7 @@ export default function Home() {
             height={388}
           />
         </div>
-        <div className="size-  top-[2825px] absolute inline-flex justify-start items-end gap-20">
+        <div className="size- left-[365px] top-[2825px] absolute inline-flex justify-start items-end gap-20">
           <Image
             src="/img_Desktop_landing03.png"
             alt="Epigram"

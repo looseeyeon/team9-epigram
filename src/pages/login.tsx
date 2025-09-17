@@ -57,7 +57,9 @@ export default function Login() {
         </div>
       </div>
       <div className="w-[1920px] h-20  py-6 left-0 top-0 absolute bg-white border-b border-zinc-300 inline-flex flex-col justify-center items-center gap-2.5 overflow-hidden">
-        <Image src="/logo.png" alt="logo" width={131} height={36} />
+        <Link href="/">
+          <Image src="/logo.png" alt="logo" width={131} height={36} />
+        </Link>
       </div>
     </div>
   );
